@@ -1261,6 +1261,20 @@ module.exports = [
             iconClass: "fa fa-dashboard",
         },
     },
+    {
+      route: "garment/monitoring-item-journal/",
+      name: "garment-monitoring-item-journal",
+      moduleId: "./modules/garment-purchasing/bussiness-central-monitoring/item-journal-monitoring/index",
+      nav: true,
+      title: "Monitoring Item Journal",
+      auth: true,
+      settings: {
+          group: "g-purchasing",
+          subGroup: "Business Central 365",
+          permission: { "H67": 1 },
+          iconClass: "fa fa-dashboard",
+      },
+    }
     // {
     //   route: "/garment/po-external/over-budget/approval/kasie",
     //   name: "approve-po-external-over-budget-kasie",
